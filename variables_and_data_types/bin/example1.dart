@@ -19,7 +19,7 @@ void main() {
   // CONST WITH DIFFERENT DATA TYPES
   // ============================================================
 
-  const int age = 21;
+  const int age = 20;
   const double height = 5.8;
   const bool isDeveloper = true;
 
