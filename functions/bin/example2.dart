@@ -6,6 +6,7 @@
 
 void main() {
   printHello();
+ 
 }
 
 // Bad: missing return type (defaults to dynamic, linter warns you)
@@ -15,3 +16,12 @@ void main() {
 void printHello() {
   print('Hello');
 }
+
+// printWork(){
+//   print("Hiii");
+// } 
+void printWork(){
+  print("HIII");
+}
+
+

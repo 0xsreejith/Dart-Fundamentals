@@ -10,10 +10,14 @@ void main() {
   sayHello();
   final sum = add(2, 3);
   print(sum); // 5
+  printHello();
+}
+void printHello(){
+  print("Wow!!");
 }
 
 void sayHello() {
-  print('Hello!');
+  print('Hello World');
 }
 
 int add(int a, int b) {
